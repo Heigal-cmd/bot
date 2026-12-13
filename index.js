@@ -47,7 +47,7 @@ let { say } = cfonts
 
 console.log(chalk.bold.redBright(`\n✎ Iniciando Yue Bot - MD\n`))
 
-say('Yue-Bot', {
+say('Gerard-Bot', {
 font: 'block',
 align: 'center',
 colors: ['white']
